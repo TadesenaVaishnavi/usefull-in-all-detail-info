@@ -1,0 +1,2 @@
+To create file and folder vs code
+mkdir -p auth/{controller,service,dto,entity,repository}
